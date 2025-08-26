@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR" >
+<head>
+  <meta charset="UTF-8" />
+  <title>Pong Touch - Estilizado</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <div class="container">
+    <h1>🏓 Pong Touch</h1>
+    <canvas id="gameCanvas" width="600" height="400"></canvas>
+
+    <div id="scoreboard">
+      <div class="score player-score">
+        <span class="label">Samuel</span>
+        <span id="playerScore">0</span>
+      </div>
+      <div class="score ai-score">
+        <span class="label">riquelme fraco</span>
+        <span id="aiScore">0</span>
+      </div>
+    </div>
+
+    <button id="restartBtn">Reiniciar Jogo</button>
+    <p class="instructions">Toque ou arraste do lado esquerdo para mover sua raquete</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
